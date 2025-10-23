@@ -1,0 +1,2 @@
+# Anomaly-Detection-System-for-Credit-Card-Fraud-Imbalanced-Data-Focus-
+This project implements and explores several state-of-the-art anomaly detection techniques—including **Isolation Forest**, **One-Class SVM**, **Local Outlier Factor (LOF)**, and **Autoencoders**—to effectively flag fraudulent credit card transactions. The focus is on finding outliers that deviate from the normal transaction patterns.
